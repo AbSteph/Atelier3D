@@ -1,0 +1,32 @@
+{
+  "name": "atelier-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Atelier 3D — gestionnaire local de fichiers d'impression 3D",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "start": "node server.js",
+    "samples": "node tools/generer-echantillons.mjs",
+    "logo:svg": "node tools/generer-logo.mjs",
+    "logo:png": "node tools/exporter-logo.mjs",
+    "logo:ico": "node tools/generer-ico.mjs",
+    "test:api": "node tests/api.test.mjs",
+    "test:e2e": "node tests/e2e.test.mjs"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/bricolage-grotesque": "6.0.1",
+    "@fontsource-variable/manrope": "6.0.0",
+    "@fontsource/ibm-plex-mono": "6.0.1",
+    "fflate": "0.8.4",
+    "playwright-core": "1.66.1",
+    "vite": "8.4.6"
+  }
+}

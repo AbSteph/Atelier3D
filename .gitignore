@@ -1,18 +1,23 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# Dépendances et caches de développement
+node_modules/
+.npm-cache/
 
-# Other files and folders
-.settings/
+# Données locales d’exécution : ne jamais publier (chemins, projets, F:\_STL, vignettes)
+data/
+*.lnk
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Données temporaires et captures de test (chemins locaux)
+tests/.tmp-*/
+tests/e2e-tmp/
+tests/captures/
+*.log
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Captures contenant des informations personnelles (nom Windows, arborescence, fichiers réels)
+docs/captures/grande-bibliotheque.png
+docs/captures/modal-browser.png
+docs/captures/folders.png
+docs/captures/library-pawn.png
+
+# L’interface compilée dist/ est volontairement versionnée :
+# elle permet de lancer l’application immédiatement après un clone,
+# sans npm install ni build (server.js n’a aucune dépendance runtime).
