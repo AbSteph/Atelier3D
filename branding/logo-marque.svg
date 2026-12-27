@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="84 58 344 398" role="img" aria-label="Symbole Atelier 3D — A stratifié en volume">
+  <title>Atelier 3D — symbole</title>
+    <defs>
+    <linearGradient id="mark-face" x1="110" y1="70" x2="400" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFD3AA"/>
+      <stop offset="0.28" stop-color="#FBA26F"/>
+      <stop offset="0.62" stop-color="#F07B4B"/>
+      <stop offset="1" stop-color="#D95A30"/>
+    </linearGradient>
+    <linearGradient id="mark-sheen" x1="120" y1="80" x2="310" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF2E3" stop-opacity="0.5"/>
+      <stop offset="0.45" stop-color="#FFF2E3" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#FFF2E3" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="mark-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect x="0" y="0" width="512" height="512" fill="#000"/>
+      <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" fill="none" stroke="#fff" stroke-width="61.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 186.48 299.12 L 306.16 299.12" fill="none" stroke="#fff" stroke-width="49.28" stroke-linecap="round"/>
+    </mask></defs>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g class="mark-extrusion">
+      <g transform="translate(19.36 15.84)" stroke="#6e2611">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g transform="translate(18.28 14.96)" stroke="#742913">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g transform="translate(17.21 14.08)" stroke="#792b14">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g transform="translate(16.13 13.2)" stroke="#7f2e16">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g transform="translate(15.06 12.32)" stroke="#843117">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g transform="translate(13.98 11.44)" stroke="#8a3419">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g transform="translate(12.91 10.56)" stroke="#8f361b">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g transform="translate(11.83 9.68)" stroke="#95391c">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g transform="translate(10.76 8.8)" stroke="#9a3c1e">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g transform="translate(9.68 7.92)" stroke="#a03f20">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g transform="translate(8.6 7.04)" stroke="#a64121">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g transform="translate(7.53 6.16)" stroke="#ab4423">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g transform="translate(6.45 5.28)" stroke="#b14724">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g transform="translate(5.38 4.4)" stroke="#b64926">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g transform="translate(4.3 3.52)" stroke="#bc4c28">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g transform="translate(3.23 2.64)" stroke="#c14f29">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g transform="translate(2.15 1.76)" stroke="#c7522b">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g transform="translate(1.08 0.88)" stroke="#cc542c">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      </g>
+      <g stroke="url(#mark-face)">
+        <path d="M 131.92 388.88 L 246.32 107.28 M 360.72 388.88 L 246.32 107.28" stroke-width="61.6"/>
+        <path d="M 186.48 299.12 L 306.16 299.12" stroke-width="49.28"/>
+      </g>
+      <g stroke="url(#mark-sheen)">
+        <path d="M 134.92 378.88 L 244.32 115.28" stroke-width="20.94" opacity="0.65"/>
+      </g>
+      <g mask="url(#mark-cut)" stroke="#6B2610" stroke-width="3.2" opacity="0.27" stroke-linecap="butt">
+        
+        <line x1="80" y1="99" x2="432" y2="99"/>
+        <line x1="80" y1="110.5" x2="432" y2="110.5"/>
+        <line x1="80" y1="122" x2="432" y2="122"/>
+        <line x1="80" y1="133.5" x2="432" y2="133.5"/>
+        <line x1="80" y1="145" x2="432" y2="145"/>
+        <line x1="80" y1="156.5" x2="432" y2="156.5"/>
+        <line x1="80" y1="168" x2="432" y2="168"/>
+        <line x1="80" y1="179.5" x2="432" y2="179.5"/>
+        <line x1="80" y1="191" x2="432" y2="191"/>
+        <line x1="80" y1="202.5" x2="432" y2="202.5"/>
+        <line x1="80" y1="214" x2="432" y2="214"/>
+        <line x1="80" y1="225.5" x2="432" y2="225.5"/>
+        <line x1="80" y1="237" x2="432" y2="237"/>
+        <line x1="80" y1="248.5" x2="432" y2="248.5"/>
+        <line x1="80" y1="260" x2="432" y2="260"/>
+        <line x1="80" y1="271.5" x2="432" y2="271.5"/>
+        <line x1="80" y1="283" x2="432" y2="283"/>
+        <line x1="80" y1="294.5" x2="432" y2="294.5"/>
+        <line x1="80" y1="306" x2="432" y2="306"/>
+        <line x1="80" y1="317.5" x2="432" y2="317.5"/>
+        <line x1="80" y1="329" x2="432" y2="329"/>
+        <line x1="80" y1="340.5" x2="432" y2="340.5"/>
+        <line x1="80" y1="352" x2="432" y2="352"/>
+        <line x1="80" y1="363.5" x2="432" y2="363.5"/>
+        <line x1="80" y1="375" x2="432" y2="375"/>
+        <line x1="80" y1="386.5" x2="432" y2="386.5"/>
+        <line x1="80" y1="398" x2="432" y2="398"/>
+        <line x1="80" y1="409.5" x2="432" y2="409.5"/>
+        <line x1="80" y1="421" x2="432" y2="421"/>
+      </g>
+    </g>
+</svg>
